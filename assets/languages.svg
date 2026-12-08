@@ -23,22 +23,22 @@
 <text x="1154" y="38" font-size="11" fill="#39ff88" text-anchor="end" letter-spacing="2">LIVE</text>
 <clipPath id="lb"><rect x="28" y="64" width="1144" height="12" rx="6"/></clipPath>
 <rect x="28" y="64" width="1144" height="12" rx="6" fill="#0d1326"/>
-<g clip-path="url(#lb)"><rect x="28" y="64" width="706.1542729514197" height="12" fill="#3178c6"/><rect x="736.1542729514197" y="64" width="190.9652963691822" height="12" fill="#f1e05a"/><rect x="929.1195693206018" y="64" width="157.43324418670164" height="12" fill="#e34c26"/><rect x="1088.5528135073034" y="64" width="38.70358015759012" height="12" fill="#663399"/><rect x="1129.2563936648935" y="64" width="25.995214605125863" height="12" fill="#00B4AB"/><rect x="1157.2516082700195" y="64" width="4.625167658455566" height="12" fill="#DA5B0B"/><rect x="1163.8767759284751" y="64" width="2.9377906342152666" height="12" fill="#3572A5"/><rect x="1168.8145665626903" y="64" width="1" height="12" fill="#A97BFF"/><rect x="1171.1245238899003" y="64" width="1" height="12" fill="#5b6b8c"/></g>
+<g clip-path="url(#lb)"><rect x="28" y="64" width="673.8892638857509" height="12" fill="#3178c6"/><rect x="703.8892638857509" y="64" width="182.17338862461332" height="12" fill="#f1e05a"/><rect x="888.0626525103642" y="64" width="150.16912778504036" height="12" fill="#e34c26"/><rect x="1040.2317802954044" y="64" width="76.05343280371741" height="12" fill="#00B4AB"/><rect x="1118.2852130991218" y="64" width="36.84903880558176" height="12" fill="#663399"/><rect x="1157.1342519047037" y="64" width="4.323310982973345" height="12" fill="#DA5B0B"/><rect x="1163.457562887677" y="64" width="2.7128144310592344" height="12" fill="#3572A5"/><rect x="1168.1703773187364" y="64" width="1" height="12" fill="#A97BFF"/><rect x="1170.7131783899829" y="64" width="1" height="12" fill="#5b6b8c"/></g>
 <g><circle cx="34" cy="112" r="5" fill="#3178c6" filter="url(#glow)"/>
   <text x="48" y="116" font-size="13" fill="#c9d6f2">TypeScript</text>
-  <text x="388" y="116" font-size="13" fill="#5b6b8c" text-anchor="end">61.9%</text></g>
+  <text x="388" y="116" font-size="13" fill="#5b6b8c" text-anchor="end">59.1%</text></g>
 <g><circle cx="424" cy="112" r="5" fill="#f1e05a" filter="url(#glow)"/>
   <text x="438" y="116" font-size="13" fill="#c9d6f2">JavaScript</text>
-  <text x="778" y="116" font-size="13" fill="#5b6b8c" text-anchor="end">16.9%</text></g>
+  <text x="778" y="116" font-size="13" fill="#5b6b8c" text-anchor="end">16.1%</text></g>
 <g><circle cx="814" cy="112" r="5" fill="#e34c26" filter="url(#glow)"/>
   <text x="828" y="116" font-size="13" fill="#c9d6f2">HTML</text>
-  <text x="1168" y="116" font-size="13" fill="#5b6b8c" text-anchor="end">13.9%</text></g>
-<g><circle cx="34" cy="140" r="5" fill="#663399" filter="url(#glow)"/>
-  <text x="48" y="144" font-size="13" fill="#c9d6f2">CSS</text>
-  <text x="388" y="144" font-size="13" fill="#5b6b8c" text-anchor="end">3.6%</text></g>
-<g><circle cx="424" cy="140" r="5" fill="#00B4AB" filter="url(#glow)"/>
-  <text x="438" y="144" font-size="13" fill="#c9d6f2">Dart</text>
-  <text x="778" y="144" font-size="13" fill="#5b6b8c" text-anchor="end">2.4%</text></g>
+  <text x="1168" y="116" font-size="13" fill="#5b6b8c" text-anchor="end">13.3%</text></g>
+<g><circle cx="34" cy="140" r="5" fill="#00B4AB" filter="url(#glow)"/>
+  <text x="48" y="144" font-size="13" fill="#c9d6f2">Dart</text>
+  <text x="388" y="144" font-size="13" fill="#5b6b8c" text-anchor="end">6.8%</text></g>
+<g><circle cx="424" cy="140" r="5" fill="#663399" filter="url(#glow)"/>
+  <text x="438" y="144" font-size="13" fill="#c9d6f2">CSS</text>
+  <text x="778" y="144" font-size="13" fill="#5b6b8c" text-anchor="end">3.4%</text></g>
 <g><circle cx="814" cy="140" r="5" fill="#DA5B0B" filter="url(#glow)"/>
   <text x="828" y="144" font-size="13" fill="#c9d6f2">Jupyter Notebook</text>
   <text x="1168" y="144" font-size="13" fill="#5b6b8c" text-anchor="end">0.6%</text></g>
