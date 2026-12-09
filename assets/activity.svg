@@ -22,7 +22,7 @@
 <circle class="blink" cx="1166" cy="33" r="4" fill="#39ff88" filter="url(#glow)"/>
 <text x="1154" y="38" font-size="11" fill="#39ff88" text-anchor="end" letter-spacing="2">LIVE</text>
 
-<text x="40" y="78" font-size="12" fill="#c9d6f2">COMMITS BY HOUR <tspan fill="#5b6b8c">(Asia/Taipei · 2581 commits, last 365d)</tspan></text>
+<text x="40" y="78" font-size="12" fill="#c9d6f2">COMMITS BY HOUR <tspan fill="#5b6b8c">(Asia/Taipei · 2590 commits, last 365d)</tspan></text>
 <line x1="434.5" y1="102" x2="434.5" y2="84" stroke="#ff2bd6"/>
 <text x="434.5" y="78" font-size="11" fill="#ff2bd6" text-anchor="middle">PEAK 13:00</text>
 <line x1="34" y1="300.5" x2="748" y2="300.5" stroke="#1b2440"/>
@@ -42,13 +42,13 @@
     <animate attributeName="height" from="0" to="55.329670329670336" dur=".8s" begin="0.07500000000000001s" fill="freeze"/>
     <animate attributeName="y" from="300" to="244.67032967032966" dur=".8s" begin="0.07500000000000001s" fill="freeze"/>
   </rect><text x="139.5" y="320" font-size="11" fill="#5b6b8c" text-anchor="middle">03</text>
-<rect x="158" y="182.03296703296704" width="22" height="117.96703296703296" rx="3" fill="url(#bar)" opacity="0.7535714285714286">
-    <animate attributeName="height" from="0" to="117.96703296703296" dur=".8s" begin="0.1s" fill="freeze"/>
-    <animate attributeName="y" from="300" to="182.03296703296704" dur=".8s" begin="0.1s" fill="freeze"/>
+<rect x="158" y="178.90109890109892" width="22" height="121.0989010989011" rx="3" fill="url(#bar)" opacity="0.7642857142857142">
+    <animate attributeName="height" from="0" to="121.0989010989011" dur=".8s" begin="0.1s" fill="freeze"/>
+    <animate attributeName="y" from="300" to="178.90109890109892" dur=".8s" begin="0.1s" fill="freeze"/>
   </rect>
-<rect x="187.5" y="196.64835164835165" width="22" height="103.35164835164834" rx="3" fill="url(#bar)" opacity="0.7035714285714285">
-    <animate attributeName="height" from="0" to="103.35164835164834" dur=".8s" begin="0.125s" fill="freeze"/>
-    <animate attributeName="y" from="300" to="196.64835164835165" dur=".8s" begin="0.125s" fill="freeze"/>
+<rect x="187.5" y="194.56043956043956" width="22" height="105.43956043956044" rx="3" fill="url(#bar)" opacity="0.7107142857142857">
+    <animate attributeName="height" from="0" to="105.43956043956044" dur=".8s" begin="0.125s" fill="freeze"/>
+    <animate attributeName="y" from="300" to="194.56043956043956" dur=".8s" begin="0.125s" fill="freeze"/>
   </rect>
 <rect x="217" y="256.15384615384613" width="22" height="43.84615384615385" rx="3" fill="url(#bar)" opacity="0.5">
     <animate attributeName="height" from="0" to="43.84615384615385" dur=".8s" begin="0.15000000000000002s" fill="freeze"/>
@@ -66,9 +66,9 @@
     <animate attributeName="height" from="0" to="101.26373626373626" dur=".8s" begin="0.225s" fill="freeze"/>
     <animate attributeName="y" from="300" to="198.73626373626374" dur=".8s" begin="0.225s" fill="freeze"/>
   </rect><text x="316.5" y="320" font-size="11" fill="#5b6b8c" text-anchor="middle">09</text>
-<rect x="335" y="208.13186813186815" width="22" height="91.86813186813187" rx="3" fill="url(#bar)" opacity="0.6642857142857143">
-    <animate attributeName="height" from="0" to="91.86813186813187" dur=".8s" begin="0.25s" fill="freeze"/>
-    <animate attributeName="y" from="300" to="208.13186813186815" dur=".8s" begin="0.25s" fill="freeze"/>
+<rect x="335" y="203.95604395604397" width="22" height="96.04395604395604" rx="3" fill="url(#bar)" opacity="0.6785714285714286">
+    <animate attributeName="height" from="0" to="96.04395604395604" dur=".8s" begin="0.25s" fill="freeze"/>
+    <animate attributeName="y" from="300" to="203.95604395604397" dur=".8s" begin="0.25s" fill="freeze"/>
   </rect>
 <rect x="364.5" y="192.47252747252747" width="22" height="107.52747252747253" rx="3" fill="url(#bar)" opacity="0.7178571428571429">
     <animate attributeName="height" from="0" to="107.52747252747253" dur=".8s" begin="0.275s" fill="freeze"/>
@@ -139,8 +139,8 @@
   <text x="1166" y="164" font-size="11" fill="#c9d6f2">1216</text>
   <text x="830" y="194" font-size="12" fill="#5b6b8c">WED</text>
   <rect x="876" y="182" width="280" height="14" rx="3" fill="#0d1326" stroke="#1b2440"/>
-  <rect x="876" y="182" width="171.36336336336336" height="14" rx="3" fill="url(#neon)" opacity="0.75"/>
-  <text x="1166" y="194" font-size="11" fill="#c9d6f2">1019</text>
+  <rect x="876" y="182" width="173.71771771771773" height="14" rx="3" fill="url(#neon)" opacity="0.75"/>
+  <text x="1166" y="194" font-size="11" fill="#c9d6f2">1033</text>
   <text x="830" y="224" font-size="12" fill="#5b6b8c">THU</text>
   <rect x="876" y="212" width="280" height="14" rx="3" fill="#0d1326" stroke="#1b2440"/>
   <rect x="876" y="212" width="179.6036036036036" height="14" rx="3" fill="url(#neon)" opacity="0.75"/>
